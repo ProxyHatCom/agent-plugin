@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.png" width="96" alt="ProxyHat"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ProxyHatCom/agent-plugin/main/assets/logo.png" width="96" alt="ProxyHat"></p>
 
 # ProxyHat agent plugin
 
