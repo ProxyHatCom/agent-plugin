@@ -1,12 +1,13 @@
 {
   "name": "proxyhat",
-  "version": "1.0.0",
+  "displayName": "ProxyHat",
+  "version": "1.0.1",
   "description": "Residential, mobile and ISP proxies for AI agents. Connect one MCP URL, sign in with OAuth, and your agent can create proxy users, pick a country or city, get ready proxy URLs, test them and track traffic.",
   "author": {
     "name": "ProxyHat",
     "url": "https://proxyhat.com"
   },
-  "homepage": "https://docs.proxyhat.com/mcp",
+  "homepage": "https://proxyhat.com/ai-agents",
   "repository": "https://github.com/ProxyHatCom/agent-plugin",
   "license": "MIT",
   "keywords": [
@@ -18,5 +19,8 @@
     "ai-agents",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://proxyhat.com/legal/privacy"
+  "privacyPolicyUrl": "https://proxyhat.com/legal/privacy",
+  "documentationUrl": "https://docs.proxyhat.com/mcp",
+  "supportUrl": "https://proxyhat.com/contact",
+  "termsOfServiceUrl": "https://proxyhat.com/legal/terms"
 }

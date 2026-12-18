@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "proxyhat",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Residential, mobile and ISP proxies for AI agents. Connect one MCP URL, sign in with OAuth, and your agent can create proxy users, pick a country or city, get ready proxy URLs, test them and track traffic.",
   "author": { "name": "ProxyHat", "url": "https://proxyhat.com" },
   "homepage": "https://docs.proxyhat.com/mcp",
