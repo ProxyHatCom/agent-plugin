@@ -1,0 +1,17 @@
+{
+  "name": "proxyhat",
+  "owner": {
+    "name": "ProxyHat",
+    "url": "https://proxyhat.com"
+  },
+  "plugins": [
+    {
+      "name": "proxyhat",
+      "source": "./",
+      "description": "Residential, mobile and ISP proxies for AI agents. Connect one MCP URL, sign in with OAuth, and your agent can create proxy users, pick a country or city, get ready proxy URLs, test them and track traffic."
+    }
+  ],
+  "metadata": {
+    "description": "ProxyHat residential, mobile and ISP proxies for AI agents, via the hosted ProxyHat MCP server."
+  }
+}

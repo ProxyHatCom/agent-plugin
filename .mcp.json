@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "proxyhat": {
+      "type": "http",
+      "url": "https://api.proxyhat.com/mcp"
+    }
+  }
+}
